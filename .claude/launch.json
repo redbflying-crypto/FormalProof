@@ -1,0 +1,33 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "lecture-slides",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8765",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "E:/Formal Proof/lecture"
+      ],
+      "port": 8765
+    },
+    {
+      "name": "prereq-slides",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8766",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "E:/Formal Proof/prerequisites"
+      ],
+      "port": 8766
+    }
+  ]
+}

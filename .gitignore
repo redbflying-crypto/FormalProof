@@ -1,0 +1,14 @@
+# Lean / Lake build output (rebuilt by `lake build`)
+.lake/
+
+# Python
+__pycache__/
+*.pyc
+
+# Claude Code per-machine settings (launch.json is shared and stays tracked)
+.claude/settings.local.json
+
+# OS / editor clutter
+Thumbs.db
+desktop.ini
+.DS_Store
