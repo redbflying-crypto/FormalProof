@@ -28,6 +28,16 @@
         "E:/Formal Proof/prerequisites"
       ],
       "port": 8766
+    },
+    {
+      "name": "course-site",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "E:/Formal Proof/web/serve.py",
+        "--port",
+        "8767"
+      ],
+      "port": 8767
     }
   ]
 }

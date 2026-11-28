@@ -12,3 +12,6 @@ __pycache__/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Course website build output (regenerate with: python web/build.py)
+site/

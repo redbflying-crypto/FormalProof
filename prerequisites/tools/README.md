@@ -16,8 +16,9 @@ Run them from the project root, `E:\Formal Proof`.
 | [`check_code.py`](check_code.py) | every code line on every slide occurs in the Lean sources or `smt/`; `<div>` tags balance per slide | `python prerequisites/tools/check_code.py` (optional filter: `… check_code.py graduate`) | 7 decks, 466 code lines, 0 problems |
 | [`check_overflow.js`](check_overflow.js) | no slide content runs past the footer or right margin; no code block or result panel needs a scrollbar | open a deck in a browser, paste the file into the developer console (F12) | 7 decks, 225 slides, 0 problems |
 | [`graduate_numbers.py`](graduate_numbers.py) | recomputes every derived number in the graduate slides and problem set (Wilson intervals, step counts, speculative decoding, P8, P10–P12), each labelled with where it is quoted | `python prerequisites/tools/graduate_numbers.py` | all values match the slides and `graduate/solutions.md` |
+| [`check_site.py`](check_site.py) | crawls the built course website in `site/`: every link and `#anchor` resolves, every `#slide-N` link names a real slide, every knowledge-thread station names exactly one slide, and every copied deck is byte-identical to its source | `python web/build.py`, then `python prerequisites/tools/check_site.py` | (2026-11-28) 56 pages, 3,451 links, 62 stations, 15 deck files, 0 problems |
 
-Both scripts are standard-library Python 3.
+The Python scripts are standard-library Python 3. `check_site.py` was itself tested: a planted missing file, a bad slide number and a missing anchor were all reported.
 
 ## What the code check does and does not do
 
