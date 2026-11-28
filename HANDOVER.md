@@ -1,6 +1,6 @@
 # Hand-over: teaching materials for three papers on AI and formal proof
 
-*Status as of 2026-11-28. Everything lives under `E:\Formal Proof\`. The folder is a git repository (branch `main`, no remote); see §5.3. All the material can be browsed as one course website; see §3 and §5.8.*
+*Status as of 2026-11-28. Everything lives under `E:\Formal Proof\`. The folder is a git repository (branch `main`), published at https://github.com/redbflying-crypto/FormalProof; see §5.3. All the material can be browsed as one course website; see §3 and §5.8.*
 
 ## 1. What this project is
 
@@ -131,7 +131,9 @@ Not machine-checked:
    * `check_site.py`: crawls the built website (§5.8) for broken links, anchors, slide links and deck copies.
 
    On 2026-11-27, the first three passed on every deck: 466 code lines, 225 slides. On 2026-11-28, `check_site.py` passed and `check_code.py` still reported 0 problems.
-3. **Version control.** The folder is a git repository (branch `main`). `.gitignore` excludes the `.lake/` build folders, `__pycache__/` and `.claude/settings.local.json`; everything else, including the three paper PDFs, is tracked. There is no remote. Before pushing to a public host, check the PDFs' arXiv licences (or untrack `papers/*.pdf`; `papers/README.md` has the links).
+3. **Version control.** The folder is a git repository (branch `main`). `.gitignore` excludes the `.lake/` build folders, `__pycache__/`, `.claude/settings.local.json` and the generated `site/`. Everything else, including the three paper PDFs, is tracked.
+   * **Remote.** `origin` is the public repository https://github.com/redbflying-crypto/FormalProof, whose `LICENSE` is MIT.
+   * **The PDFs.** They were published deliberately, but they remain the authors' work under their arXiv licences; the MIT licence does not cover them. If an author objects, untrack `papers/*.pdf`; `papers/README.md` has the arXiv links.
 4. **The papers are arXiv v1 preprints.** `SUMMARIES.md`, and every number quoted from the papers on the slides, refer to v1. Re-check them if a new version appears.
 5. **Two versions of the running example tell different stories, intentionally.**
    * The beginner and compact material uses a propositional one-request model, where the defence-in-depth residue is `(true, false, false)`.
